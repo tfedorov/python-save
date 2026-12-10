@@ -1,0 +1,6 @@
+{"user":"alice","type":"login","duration":120}
+{"user":"bob","type":"click","duration":50}
+{"user":"alice","type":"click","duration":80}
+invalid json
+{"user":"bob","type":"login","duration":200}
+{"user":"charlie","type":"click","duration":150}
